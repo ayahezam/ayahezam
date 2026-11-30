@@ -52,7 +52,7 @@ Building intelligent systems at the intersection of **AI**, **full-stack develop
 Currently designing practical intelligent systems & collaborative technical innovation.
 
 <details>
-<summary><b>&#128100;&nbsp; Tech stack</b></summary>
+<summary><b>Tech stack</b></summary>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,django,react,postgres,docker,github,git,flutter,dart,torch,sklearn,figma&perline=8" />
@@ -67,7 +67,7 @@ Currently designing practical intelligent systems & collaborative technical inno
 
 ## &#128187; Featured projects
 
-The ones I'm most proud of.
+
 
 | Project | Description | Tech | Repo |
 |---|---|---|---|
@@ -82,7 +82,7 @@ The ones I'm most proud of.
 
 ---
 
-## &#9888; Organizations & Activities
+##  Organizations & Activities
 
 MobAI (Skill & Tell Club) · DevSprint (CSE Club) · DataHack (CSE multimedia team) · Ignite (EBEC logistics team)  
 Hackathons: Mathurance (finance) · BitCamp (robotics) · ESMS
