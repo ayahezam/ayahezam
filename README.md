@@ -49,6 +49,4 @@ Building intelligent systems at the intersection of **AI**, **full-stack develop
 
 ---
 
-<p align="center">
-  <sub>Design: Spline Sans headings · Virginia monospace for tech/tags · Dark purple (#8b5cf6) &amp; black palette · Subtle ASCII background: create the things you wished existed.</sub>
-</p>
+
