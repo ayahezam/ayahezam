@@ -14,27 +14,27 @@
 <summary><b>&#9654;&nbsp; create the things you wished existed</b></summary>
 
 ```
-                                       ___________
-                                     /             \
-                                    |   [  CODE  ]  |
-                                    |   [ BUILD  ]  |
-                                    |   [ SHIP   ]  |
-                                     \_____________/
-        .                                              .
-      .        .                 __________        .        .
-    .        .        .        /            \      .        .       .
-   .                  .      |   CREATE     |    .                  .
-     .        .        .     |   THE        |   .        .        .
-   .                    .    |   FUTURE     | .                    .
-     .        .        .     |   YOU        |   .        .        .
-   .                        |   WISHED     |                        .
-     .        .        .     |   EXISTED    |   .        .        .
-   .                  .      \____________/    .                  .
-    .        .        .                    .        .        .
-      .        .                ______        .        .
-        .        .            /      \      .        .
-                          |  [ >_ ]  |
-                          \________/
+                                        ___________
+                                      /             \
+                                     |   [  CODE  ]  |
+                                     |   [ BUILD  ]  |
+                                     |   [ SHIP   ]  |
+                                      \_____________/
+         .                                              .
+       .        .                 __________        .        .
+     .        .        .        /            \      .        .       .
+    .                  .      |   CREATE     |    .                  .
+      .        .        .     |   THE        |   .        .        .
+    .                    .    |   FUTURE     | .                    .
+      .        .        .     |   YOU        |   .        .        .
+    .                        |   WISHED     |                        .
+      .        .        .     |   EXISTED    |   .        .        .
+    .                  .      \____________/    .                  .
+     .        .        .                    .        .        .
+       .        .                ______        .        .
+         .        .            /      \      .        .
+                           |  [ >_ ]  |
+                           \________/
 
     >  git clone --recursive https://github.com/ayahezam
     >  npm install && npm run build
@@ -71,27 +71,18 @@ The ones I'm most proud of.
 
 | Project | Description | Tech | Repo |
 |---|---|---|---|
-| **CAAR — IT Intervention & Ticket Management** <sub>Internship · Full-Stack</sub> | Role-based ticket lifecycle system centralizing support requests across company agencies. Secure REST APIs, Google OAuth2, Groq AI-assisted recommendations, Docker + Nginx/Gunicorn production deployment. | Python · Django · DRF · React · PostgreSQL · Docker · Groq · JWT | [View repo &#8594;](https://github.com/ayahezam/CAAR-ITSupportSystem) |
-| **Drone Delivery Optimization** <sub>Optimization · Metaheuristics</sub> | Energy-constrained multi-drone CVRP over Algiers with 4 no-fly zones. Branch-and-Bound (backward induction), Genetic Algorithm, Ant Colony System, SimPy validation, folium maps. | Python · NumPy · Shapely · Folium · SimPy · Matplotlib | [View repo &#8594;](https://github.com/ayahezam/drone-delivery-optimization) |
-| **Model Inversion Attack & Defense** <sub>AI Security · Deep Learning</sub> | Model inversion attacks in facial recognition using vulnerable CNN architectures. Adversarial attacks, reconstruction experiments, training pipelines, attack evaluation. | Python · PyTorch · CNN | [Add to GitHub &#8594;](https://github.com/ayahezam) |
-| **Student Profiling Analysis** <sub>Data Mining · Machine Learning</sub> | Led a team of four ENSIA students building ML/data-mining models for student profiling — EDA, feature analysis, clustering, predictive modeling, presented to professors. | Python · Scikit-learn · Pandas | [Add to GitHub &#8594;](https://github.com/ayahezam) |
-| **Time Series & Data Analysis** <sub>Statistics · TSA</sub> | Time-series classification for household appliance energy consumption (ACS-F1 Kaggle) using Python; CO / environmental trends with R on UCI Air Quality. | Python · R · Kaggle | [Add to GitHub &#8594;](https://github.com/ayahezam) |
-| **Youppie — Pet Owner App** <sub>Mobile · Flutter</sub> | All-in-one mobile app for pet owners: veterinary listings, lost-and-found, community feed. Team of four ENSIA students. | Flutter · Dart · Firebase · Firestore | [Add to GitHub &#8594;](https://github.com/ayahezam) |
-| **Smart Farming Resource Allocation** <sub>Optimization · University</sub> | Optimization-based resource-allocation in agriculture. Search algorithms, constraint-based reasoning, resource management. Team of six. | Python · OR-Tools | [Add to GitHub &#8594;](https://github.com/ayahezam) |
+| **CAAR — IT Intervention & Ticket Management** <sub>Internship · Full-Stack</sub> | Role-based ticket lifecycle system centralizing support requests across company agencies. Secure REST APIs, Google OAuth2, Groq AI-assisted recommendations, Docker + Nginx/Gunicorn production deployment. | `Python` `Django` `DRF` `React` `PostgreSQL` `Docker` `Groq` `JWT` | [View repo →](https://github.com/ayahezam/CAAR-ITSupportSystem) |
+| **Drone Delivery Optimization** <sub>Optimization · Metaheuristics</sub> | Energy-constrained multi-drone CVRP over Algiers with 4 no-fly zones. Branch-and-Bound (backward induction), Genetic Algorithm, Ant Colony System, SimPy validation, folium maps. | `Python` `NumPy` `Shapely` `Folium` `SimPy` `Matplotlib` | [View repo →](https://github.com/ayahezam/drone-delivery-optimization) |
+| **IGA — AI Product Catalog** <sub>Computer Vision · Data Pipelines</sub> | Industry-supervised AI product catalog & product-sheet generation. Computer vision, product-information extraction, intelligent data-processing pipelines. | `Python` `Computer Vision` `NLP` `Pandas` | [View repo →](https://github.com/ayahezam/AI-Product-Catalog-Engine) |
+| **Model Inversion Attack & Defense** <sub>AI Security · Deep Learning</sub> | Plug-and-play model inversion pipeline for facial recognition. Flexible GAN priors, label smoothing analysis, knowledge-extraction evaluation, attack/defense experiments. | `Python` `PyTorch` `CNN` `GAN` | [View repo →](https://github.com/ayahezam/model-inversion) |
+| **Student Profiling Analysis** <sub>Data Mining · Machine Learning</sub> | Data-mining–based analysis of ENSIA students’ performance. Pattern discovery, student profiling, performance prediction with supervised & unsupervised learning. Team of four ENSIA students. | `Python` `Scikit-learn` `Pandas` | [View repo →](https://github.com/ayahezam/ENSIA-students-performance) |
+| **Time Series & Data Analysis** <sub>Statistics · TSA</sub> | Time-series classification for household appliance energy consumption (ACS-F1 Kaggle); CO / environmental trends with R on UCI Air Quality. | `Python` `R` `Kaggle` | [View repo →](https://github.com/ayahezam) |
+| **Youppie — Pet Owner App** <sub>Mobile · Flutter</sub> | All-in-one mobile app for pet owners: veterinary listings, lost-and-found, community feed. Team of four ENSIA students. | `Flutter` `Dart` `Firebase` `Firestore` | [View repo →](https://github.com/ayahezam/Youppie-admin) |
+| **Smart Farming Resource Allocation** <sub>Optimization · University</sub> | Optimization-based resource allocation in agriculture. Search algorithms, constraint-based reasoning, resource management. Team of six. | `Python` `OR-Tools` | [View repo →](https://github.com/ayahezam) |
 
 ---
 
-## &#9888; In my CV — not yet on GitHub
-
-Push these so GitHub matches your CV:
-
-1. **Drone-Based Delivery Optimization** — now pushed at `ayahezam/drone-delivery-optimization` &#10003;
-2. **IGA — AI Product Catalog & Product Sheet Generation** — computer vision, product-information extraction, intelligent data-processing pipelines (industry-supervised)
-3. **Smart Farming Resource Allocation** — exists locally; not yet initialized as a git repo / pushed
-
----
-
-## &#127923; Organizations & Activities
+## &#9888; Organizations & Activities
 
 MobAI (Skill & Tell Club) · DevSprint (CSE Club) · DataHack (CSE multimedia team) · Ignite (EBEC logistics team)  
 Hackathons: Mathurance (finance) · BitCamp (robotics) · ESMS
@@ -99,9 +90,5 @@ Hackathons: Mathurance (finance) · BitCamp (robotics) · ESMS
 ---
 
 <p align="center">
-  <sub>Made with Spline Sans + Virginia. Dark purple &amp; black palette. ASCII background: create the things you wished existed.</sub>
+  <sub>Design: Spline Sans headings · Virginia monospace for tech/tags · Dark purple (#8b5cf6) &amp; black palette · Subtle ASCII background: create the things you wished existed.</sub>
 </p>
-
-<!--
-**ayahezam/ayahezam** is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
