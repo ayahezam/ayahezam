@@ -1,6 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=24&duration=4000&pause=1000&color=8B5CF6&center=true&v=true&lines=aya.hezam;AI+Engineering+Student+%2F+ENSIA;create+the+things+you+wished+existed" />
-</p>
+
 
 <p align="center">
   <a href="https://github.com/ayahezam"><img src="https://img.shields.io/badge/GitHub-ayahezam-8B5CF6?logo=github&logoColor=white&style=for-the-badge"/></a>
@@ -15,7 +14,7 @@
 
 ---
 
-## &#128221; About me
+##  About me
 
 Fourth-year **AI Engineering** student at **ENSIA** (Algiers, DZ).  
 Building intelligent systems at the intersection of **AI**, **full-stack development**, and **cybersecurity**.  
@@ -35,7 +34,7 @@ Currently designing practical intelligent systems & collaborative technical inno
 
 ---
 
-## &#128187; Featured projects
+##  Featured projects
 
 
 
