@@ -7,8 +7,6 @@
   <a href="https://ayahezam.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"></a>
 </p>
 
----
-
 
 
 
@@ -18,7 +16,6 @@
 
 Fourth-year **AI Engineering** student at **ENSIA** (Algiers, DZ).  
 Building intelligent systems at the intersection of **AI**, **full-stack development**, and **cybersecurity**.  
-Currently designing practical intelligent systems & collaborative technical innovation.
 
 <details>
 <summary><b>Tech stack</b></summary>
@@ -49,12 +46,6 @@ Currently designing practical intelligent systems & collaborative technical inno
 | **Youppie — Pet Owner App** <sub>Mobile · Flutter</sub> | All-in-one mobile app for pet owners: veterinary listings, lost-and-found, community feed. Team of four ENSIA students. | `Flutter` `Dart` `Firebase` `Firestore` | [View repo →](https://github.com/ayahezam/Youppie-admin) |
 | **Smart Farming Resource Allocation** <sub>Optimization · University</sub> | Optimization-based resource allocation in agriculture. Search algorithms, constraint-based reasoning, resource management. Team of six. | `Python` `OR-Tools` | [View repo →](https://github.com/ayahezam) |
 
----
-
-##  Organizations & Activities
-
-MobAI (Skill & Tell Club) · DevSprint (CSE Club) · DataHack (CSE multimedia team) · Ignite (EBEC logistics team)  
-Hackathons: Mathurance (finance) · BitCamp (robotics) · ESMS
 
 ---
 
