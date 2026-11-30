@@ -10,38 +10,8 @@
 
 ---
 
-<details>
-<summary><b>&#9654;&nbsp; create the things you wished existed</b></summary>
 
-```
-                                        ___________
-                                      /             \
-                                     |   [  CODE  ]  |
-                                     |   [ BUILD  ]  |
-                                     |   [ SHIP   ]  |
-                                      \_____________/
-         .                                              .
-       .        .                 __________        .        .
-     .        .        .        /            \      .        .       .
-    .                  .      |   CREATE     |    .                  .
-      .        .        .     |   THE        |   .        .        .
-    .                    .    |   FUTURE     | .                    .
-      .        .        .     |   YOU        |   .        .        .
-    .                        |   WISHED     |                        .
-      .        .        .     |   EXISTED    |   .        .        .
-    .                  .      \____________/    .                  .
-     .        .        .                    .        .        .
-       .        .                ______        .        .
-         .        .            /      \      .        .
-                           |  [ >_ ]  |
-                           \________/
 
-    >  git clone --recursive https://github.com/ayahezam
-    >  npm install && npm run build
-    >  ship it
-```
-
-</details>
 
 ---
 
