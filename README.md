@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://github.com/ayahezam"><img src="https://img.shields.io/badge/GitHub-ayahezam-8B5CF6?logo=github&logoColor=white&style=for-the-badge"/></a>
   <a href="mailto:aya.elatra.hezam@gmail.com"><img src="https://img.shields.io/badge/Email-aya.elatra.hezam@gmail.com-8B5CF6?logo=gmail&logoColor=white&style=for-the-badge"/></a>
-  <a href="https://ayahezam.github.io/portfolio/"><img src="https://img.shields.io/badge/LinkedIn-ayahezam-8B5CF6?logo=linkedin&logoColor=white&style=for-the-badge"/></a>
+  <a href="https://ayahezam.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"></a>
 </p>
 
 ---
