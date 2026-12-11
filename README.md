@@ -1,52 +1,13 @@
-<p align="center">
-
-
-<p align="center">
-  <a href="https://github.com/ayahezam"><img src="https://img.shields.io/badge/GitHub-ayahezam-8B5CF6?logo=github&logoColor=white&style=for-the-badge"/></a>
-  <a href="mailto:aya.elatra.hezam@gmail.com"><img src="https://img.shields.io/badge/Email-aya.elatra.hezam@gmail.com-8B5CF6?logo=gmail&logoColor=white&style=for-the-badge"/></a>
-  <a href="https://ayahezam.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"></a>
-</p>
-
-
-
-
----
-
-##  About me
-
-Fourth-year **AI Engineering** student at **ENSIA** (Algiers, DZ).  
-Building intelligent systems at the intersection of **AI**, **full-stack development**, and **cybersecurity**.  
-
-<details>
-<summary><b>Tech stack</b></summary>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,react,postgres,docker,github,git,flutter,dart,torch,sklearn,figma&perline=8" />
-</p>
-
-**Languages:** Python · R · Java · C++ · Dart · TypeScript · HTML · SQL  
-**Tools:** Django · DRF · React · PostgreSQL · Docker · Nginx · Gunicorn · Git · Groq · JWT · OAuth2 · Firebase · Firestore  
-**Domains:** AI Security · Machine Learning · Data Mining · Time Series · Computer Vision · Optimization · Robotics
-</details>
-
----
-
-##  Featured projects
-
-
+## Featured projects
 
 | Project | Description | Tech | Repo |
 |---|---|---|---|
 | **CAAR — IT Intervention & Ticket Management** <sub>Internship · Full-Stack</sub> | Role-based ticket lifecycle system centralizing support requests across company agencies. Secure REST APIs, Google OAuth2, Groq AI-assisted recommendations, Docker + Nginx/Gunicorn production deployment. | `Python` `Django` `DRF` `React` `PostgreSQL` `Docker` `Groq` `JWT` | [View repo →](https://github.com/ayahezam/CAAR-ITSupportSystem) |
 | **Drone Delivery Optimization** <sub>Optimization · Metaheuristics</sub> | Energy-constrained multi-drone CVRP over Algiers with 4 no-fly zones. Branch-and-Bound (backward induction), Genetic Algorithm, Ant Colony System, SimPy validation, folium maps. | `Python` `NumPy` `Shapely` `Folium` `SimPy` `Matplotlib` | [View repo →](https://github.com/ayahezam/drone-delivery-optimization) |
 | **IGA — AI Product Catalog** <sub>Computer Vision · Data Pipelines</sub> | Industry-supervised AI product catalog & product-sheet generation. Computer vision, product-information extraction, intelligent data-processing pipelines. | `Python` `Computer Vision` `NLP` `Pandas` | [View repo →](https://github.com/ayahezam/AI-Product-Catalog-Engine) |
+| **AI-Powered Medical Consultation Assistant** <sub>Speech Recognition · NLP · Healthcare AI · In Progress</sub> | AI-powered system processing recorded or live doctor–patient consultations. Transcribes medical conversations in Algerian Arabic and French and generates structured clinical notes, reducing administrative workload and allowing physicians to focus more on patient care. | `Python` `ASR` `NLP` `LLMs` `Medical AI` | In progress |
 | **Model Inversion Attack & Defense** <sub>AI Security · Deep Learning</sub> | Plug-and-play model inversion pipeline for facial recognition. Flexible GAN priors, label smoothing analysis, knowledge-extraction evaluation, attack/defense experiments. | `Python` `PyTorch` `CNN` `GAN` | [View repo →](https://github.com/ayahezam/model-inversion) |
 | **Student Profiling Analysis** <sub>Data Mining · Machine Learning</sub> | Data-mining–based analysis of ENSIA students’ performance. Pattern discovery, student profiling, performance prediction with supervised & unsupervised learning. Team of four ENSIA students. | `Python` `Scikit-learn` `Pandas` | [View repo →](https://github.com/ayahezam/ENSIA-students-performance) |
 | **Time Series & Data Analysis** <sub>Statistics · TSA</sub> | Time-series classification for household appliance energy consumption (ACS-F1 Kaggle); CO / environmental trends with R on UCI Air Quality. | `Python` `R` `Kaggle` | [View repo →](https://github.com/ayahezam) |
 | **Youppie — Pet Owner App** <sub>Mobile · Flutter</sub> | All-in-one mobile app for pet owners: veterinary listings, lost-and-found, community feed. Team of four ENSIA students. | `Flutter` `Dart` `Firebase` `Firestore` | [View repo →](https://github.com/ayahezam/Youppie-admin) |
 | **Smart Farming Resource Allocation** <sub>Optimization · University</sub> | Optimization-based resource allocation in agriculture. Search algorithms, constraint-based reasoning, resource management. Team of six. | `Python` `OR-Tools` | [View repo →](https://github.com/ayahezam) |
-
-
----
-
-
